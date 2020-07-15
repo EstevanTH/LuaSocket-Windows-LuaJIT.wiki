@@ -1,6 +1,6 @@
 # OBS Studio
 
-In OBS Studio (x86-64 variant), I suggest the following locations:
+In [OBS Studio](https://obsproject.com/docs/scripting.html) (x86-64 variant), I suggest the following locations:
 
 - `<installation_directory>\bin\64bit\lua\ltn12.lua`
 - `<installation_directory>\bin\64bit\lua\mime.lua`
